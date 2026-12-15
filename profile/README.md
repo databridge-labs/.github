@@ -1,53 +1,13 @@
-<p align="center">
-  <img src="https://github.com/databridge-labs.png" alt="DataBridge" width="120">
-</p>
+<img src="https://github.com/databridge-labs.png" alt="DataBridge Labs" width="200">
 
-<h1 align="center">DataBridge</h1>
+[DataBridge Labs](https://github.com/databridge-labs) builds open-source infrastructure for modern data engineering, integration and orchestration.
 
-<p align="center">
-  Open-source infrastructure for modern data engineering.
-</p>
+Our core project, [DataBridge](https://github.com/databridge-labs/databridge), combines a Python control plane with a C++ execution layer. It aims to provide a modular, vendor-neutral foundation for data movement, transformation and validation.
 
-<p align="center">
-  <a href="https://databridge-labs.github.io/docs/">Documentation</a> ·
-  <a href="https://github.com/databridge-labs/databridge">GitHub</a> ·
-  <a href="https://github.com/databridge-labs/docs/blob/main/project/roadmap.md">Roadmap</a>
-</p>
+We believe in open development, reliable engineering and accessible data infrastructure. DataBridge is currently in early development, and contributions from the community are welcome.
 
----
+DataBridge is released under the [Apache License 2.0](https://github.com/databridge-labs/databridge/blob/main/LICENSE).
 
-## About
+Explore our [architecture](https://github.com/databridge-labs/docs/blob/main/architecture/hybrid-execution.md), [development roadmap](https://github.com/databridge-labs/docs/blob/main/project/roadmap.md) and [contribution guidelines](https://github.com/databridge-labs/databridge/blob/main/CONTRIBUTING.md).
 
-DataBridge Labs builds open-source tools for data engineering,
-integration, transformation and orchestration.
-
-Our core project, DataBridge, combines a Python control plane
-with a C++ execution layer to provide a modular, efficient
-and reliable foundation for data integration workflows.
-
-## Engineering Focus
-
-- Extensible data source and destination connectors.
-- High-performance columnar data processing.
-- Declarative pipeline configuration and execution.
-- Data quality, validation and observability.
-- Vendor-neutral and local-first infrastructure.
-
-## Repositories
-
-| Repository | Description |
-| :--- | :--- |
-| [databridge](https://github.com/databridge-labs/databridge) | Core data integration and execution engine |
-| [docs](https://github.com/databridge-labs/docs) | Documentation, architecture and roadmap |
-
-## Technology
-
-Python · C++20 · Apache Arrow · Docker · CMake · GitHub Actions
-
-## Community
-
-DataBridge is currently in early development.
-Contributions, technical discussions, bug reports and
-feature proposals are welcome.
-
-Licensed under the Apache License 2.0.
+Learn more: https://databridge-labs.github.io/docs/
